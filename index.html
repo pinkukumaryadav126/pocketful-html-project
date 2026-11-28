@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Budget Buddy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#top">pocketful<span>.</span></a>
+    <nav>
+      <a href="#top">Home</a>
+      <a href="#budget">My budget</a>
+      <a href="#expenses">Expenses</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="welcome">
+      <p class="small-title">YOUR MONEY, YOUR PACE ✳</p>
+      <h1>Hey there, spend smart!</h1>
+      <p>Keep an eye on your budget and make your money go further.</p>
+      <a class="button" href="#add-expense">+ Add an expense</a>
+    </section>
+
+    <section class="summary">
+      <div class="card green-card">
+        <p>Available to spend</p>
+        <h2 id="remainingMoney">₹0</h2>
+        <span id="remainingMessage">You're right on track</span>
+      </div>
+      <div class="card">
+        <p>Monthly budget</p>
+        <h2 id="monthlyBudget">₹0</h2>
+        <button class="plain-button" id="changeBudgetButton">Change budget</button>
+      </div>
+      <div class="card">
+        <p>Spent so far</p>
+        <h2 id="totalSpent">₹0</h2>
+        <span id="spentPercent">0% of your budget</span>
+      </div>
+    </section>
+
+    <section class="columns">
+      <div class="card" id="budget">
+        <p class="small-title">THE BIG PICTURE</p>
+        <h2>Your monthly budget</h2>
+        <div class="progress-info">
+          <span>Spent: <b id="progressSpent">₹0</b></span>
+          <span>Left: <b id="progressLeft">₹0</b></span>
+        </div>
+        <div class="progress-background">
+          <div id="progressBar"></div>
+        </div>
+        <p class="hint" id="progressMessage">Every little choice adds up.</p>
+      </div>
+
+      <div class="card">
+        <p class="small-title">WHERE IT GOES</p>
+        <h2>Spending by category</h2>
+        <ul id="categoryList" class="category-list"></ul>
+      </div>
+    </section>
+
+    <section class="card add-card" id="add-expense">
+      <div>
+        <p class="small-title">MAKE A NOTE</p>
+        <h2>Add an expense</h2>
+        <p class="hint">Write it down so you remember where your money went.</p>
+      </div>
+
+      <form id="expenseForm">
+        <label for="expenseName">What did you spend on?</label>
+        <input
+          id="expenseName"
+          type="text"
+          placeholder="Example: lunch"
+          required
+        >
+
+        <div class="form-row">
+          <div>
+            <label for="expenseAmount">Amount (₹)</label>
+            <input
+              id="expenseAmount"
+              type="number"
+              min="1"
+              placeholder="120"
+              required
+            >
+          </div>
+
+          <div>
+            <label for="expenseCategory">Category</label>
+            <select id="expenseCategory">
+              <option>Food</option>
+              <option>Travel</option>
+              <option>Study</option>
+              <option>Shopping</option>
+              <option>Fun</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+
+        <button class="button" type="submit">Save expense</button>
+      </form>
+    </section>
+
+    <section class="card" id="expenses">
+      <div class="expense-heading">
+        <div>
+          <p class="small-title">THE LATEST</p>
+          <h2>Recent expenses</h2>
+        </div>
+
+        <label class="filter-label" for="categoryFilter">
+          Show:
+          <select id="categoryFilter">
+            <option value="All">All</option>
+            <option>Food</option>
+            <option>Travel</option>
+            <option>Study</option>
+            <option>Shopping</option>
+            <option>Fun</option>
+            <option>Other</option>
+          </select>
+        </label>
+      </div>
+
+      <p class="hint">Your money story, one little moment at a time.</p>
+      <ul id="expenseList" class="expense-list"></ul>
+      <p id="emptyMessage" class="empty-message">
+        No expenses in this category yet.
+      </p>
+      <button id="clearButton" class="plain-button">Clear all expenses</button>
+    </section>
+  </main>
+
+  <footer>
+    Made for the little things that add up
+    <span>♥</span> · Student Budget Buddy
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

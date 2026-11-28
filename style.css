@@ -1,0 +1,383 @@
+/* Simple styles for the Student Budget Buddy website */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f8f4;
+  color: #252c27;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 8%;
+  background: #fff;
+  border-bottom: 1px solid #e9eee7;
+}
+
+.logo {
+  color: #252c27;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #79a57c;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+}
+
+nav a {
+  color: #68736a;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #34734d;
+}
+
+main {
+  width: 84%;
+  max-width: 1050px;
+  margin: 35px auto;
+}
+
+.welcome {
+  padding: 32px;
+  margin-bottom: 18px;
+  border-radius: 18px;
+  background: #e8f1e5;
+}
+
+.small-title {
+  color: #739477;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.welcome h1 {
+  margin: 10px 0;
+  font-size: 34px;
+}
+
+.welcome > p:not(.small-title) {
+  color: #68736a;
+}
+
+.button {
+  display: inline-block;
+  padding: 11px 16px;
+  border: 0;
+  border-radius: 9px;
+  background: #397751;
+  color: white;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #2b623f;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.card {
+  padding: 20px;
+  margin-bottom: 14px;
+  border: 1px solid #e9eee7;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.summary .card {
+  min-height: 135px;
+  margin: 0;
+}
+
+.green-card {
+  background: #e5f0e3;
+}
+
+.summary .card p {
+  margin: 0;
+  color: #748077;
+  font-size: 13px;
+}
+
+.summary h2 {
+  margin: 12px 0 8px;
+  font-size: 27px;
+}
+
+.summary span {
+  color: #6a8b6e;
+  font-size: 12px;
+}
+
+.plain-button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #397751;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.plain-button:hover {
+  text-decoration: underline;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.card h2 {
+  margin: 8px 0 18px;
+  font-size: 19px;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  margin: 22px 0 10px;
+  color: #7b847d;
+  font-size: 13px;
+}
+
+.progress-info b {
+  color: #354338;
+}
+
+.progress-background {
+  height: 10px;
+  border-radius: 10px;
+  background: #edf1eb;
+  overflow: hidden;
+}
+
+#progressBar {
+  width: 0;
+  height: 100%;
+  border-radius: 10px;
+  background: #83ad80;
+}
+
+.hint {
+  color: #89928b;
+  font-size: 12px;
+}
+
+.category-list,
+.expense-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.category-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f2ef;
+  color: #69736a;
+  font-size: 13px;
+}
+
+.category-list li:last-child {
+  border-bottom: 0;
+}
+
+.category-list b {
+  color: #39433b;
+}
+
+.add-card form {
+  max-width: 600px;
+  margin-top: 20px;
+}
+
+label {
+  display: block;
+  margin: 12px 0 6px;
+  color: #505b51;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+input,
+select {
+  width: 100%;
+  min-height: 40px;
+  padding: 9px 11px;
+  border: 1px solid #dfe6dd;
+  border-radius: 8px;
+  background: white;
+  color: #333d35;
+  font-size: 14px;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid #b7d0b5;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.add-card form > .button {
+  margin-top: 14px;
+}
+
+.expense-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.filter-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #6d776e;
+  font-weight: normal;
+}
+
+.filter-label select {
+  width: auto;
+  min-width: 110px;
+}
+
+.expense-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid #edf0eb;
+}
+
+.expense-info strong,
+.expense-info span {
+  display: block;
+}
+
+.expense-info strong {
+  font-size: 14px;
+}
+
+.expense-info span {
+  margin-top: 4px;
+  color: #919991;
+  font-size: 12px;
+}
+
+.expense-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.expense-right b {
+  font-size: 14px;
+}
+
+.delete-button {
+  padding: 5px 9px;
+  border: 0;
+  border-radius: 6px;
+  background: #f7eeeb;
+  color: #a46859;
+  cursor: pointer;
+}
+
+.empty-message {
+  color: #8a938b;
+  font-size: 13px;
+}
+
+#clearButton {
+  margin-top: 12px;
+}
+
+footer {
+  padding: 20px;
+  color: #8a938b;
+  font-size: 12px;
+  text-align: center;
+}
+
+footer span {
+  color: #ce927f;
+}
+
+@media (max-width: 700px) {
+  .header {
+    padding: 16px 5%;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  main {
+    width: 90%;
+    margin-top: 22px;
+  }
+
+  .summary {
+    grid-template-columns: 1fr;
+  }
+
+  .columns {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome {
+    padding: 24px;
+  }
+
+  .welcome h1 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 420px) {
+  .header {
+    display: block;
+  }
+
+  nav {
+    margin-top: 12px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
